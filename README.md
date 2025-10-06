@@ -4,33 +4,33 @@
 
 ---
 
-### 🧰 Technical Skills
+###  Technical Skills
 - **Languages:** Java, Python, JavaScript, SQL, HTML, CSS  
 - **Frameworks & Tools:** React, Angular, Node.js, Express, MongoDB, Git  
 - **Concepts:** OOP, Database Design, API Development, Full-Stack Web Development, Agile  
 
 ---
 
-### 🧩 Featured Projects
+###  Featured Projects
 
-#### 📧 Email Management System (Java)
+####  Email Management System (Java)
 A console-based application implementing OOP principles, file handling, and string manipulation.
 
-#### 💵 Simple Point-of-Sale (Python)
+####  Simple Point-of-Sale (Python)
 A lightweight POS system handling sales, inventory, and transaction records using file I/O.
 
-#### 📚 Library Management App (Angular, Node.js)
+####  Library Management App (Angular, Node.js)
 Full-stack web application for browsing, adding, and managing library items with dynamic Angular components.
 
-#### 🏥 Hospital Management System (SQL)
+####  Hospital Management System (SQL)
 Database system demonstrating normalization, relational design, and query optimization.
 
-#### 🍲 Flavor Pot (Capstone Project)
+####  Flavor Pot (Capstone Project)
 Full-stack recipe web app using **React**, **Node.js**, and **NoSQL**, featuring responsive design and RESTful API integration.
 
 ---
 
-### 🌱 Currently Learning
+### Currently Learning
 - Cloud Computing (AWS)
 - Advanced API Architecture
 - Scalable Web Application Deployment
