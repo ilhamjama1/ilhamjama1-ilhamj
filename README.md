@@ -1,5 +1,3 @@
-# 👋 Hi, I'm Ilham Jama
-
 🎓 **Master’s Student in Software Engineering** at the University of St. Thomas (Graduating Spring 2026)  
 💡 Passionate about building efficient, user-friendly applications using modern full-stack technologies.  
 🚀 Currently developing my capstone project — *Flavor Pot*, a full-stack food recipe app using React, NoSQL, RESTful APIs, and responsive UI design.
